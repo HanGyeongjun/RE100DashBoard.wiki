@@ -6,8 +6,7 @@
 
 
 ## commit type
-- Feat : 새로운 기능 구현
-- Design : UI 디자인 구현, 변경
+- Feat : 새로운 기능 구현, 디자인 포함
 - Fix : 버그, 오류 해결
 - Style : 코드 의미에 영향을 주지 않는 변경사항, 포맷팅
 - Refactor : 전면 수정이 있을 때 사용
