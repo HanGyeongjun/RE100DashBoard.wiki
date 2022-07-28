@@ -2,7 +2,7 @@
 [타입] 제목 #이슈번호 의 형식으로 commit 작성 <br><br>
 **예시** <br>
 [Feat] 로그인 기능 추가 #11 <br>
-[Design] 로그인 화면 UI 구현 #12
+[Stype] 로그인 화면 불필요한 개행 제거 #12
 
 
 ## commit type
